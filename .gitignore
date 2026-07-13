@@ -1,0 +1,9 @@
+data/2019-Oct.csv
+data/2019-Nov.csv
+data/cleaned_data.csv
+data/funnel.db
+data/archive.zip
+data/archive/
+venv/
+*.DS_Store
+__pycache__/
