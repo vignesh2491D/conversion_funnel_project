@@ -2,6 +2,10 @@
 
 > An end-to-end data project showcasing a journey from Business Analyst to Data Engineer — built on more than 42 million real e-commerce events.
 
+**[▶ Try the live discount simulator](https://conversionfunnelproject-ldkyjsqdjyrsidwf9heamz.streamlit.app/)** (it may take a minute to wake up)
+
+[![Discount simulator comparing the profit from three discount strategies](dashboard/simulator.png)](https://conversionfunnelproject-ldkyjsqdjyrsidwf9heamz.streamlit.app/)
+
 ---
 
 ## 🎯 Project Overview

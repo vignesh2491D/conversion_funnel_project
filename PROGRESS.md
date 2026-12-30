@@ -2,7 +2,7 @@
 
 What is done, what changed from the original plan, and what is left.
 
-**Status:** the analysis, model and simulator are finished. Publishing and deployment are left.
+**Status:** finished and live. Only the learning log is left.
 
 ---
 
@@ -24,6 +24,7 @@ What is done, what changed from the original plan, and what is left.
 - [x] Discount simulator (`src/simulator.py`, `app/app.py`)
 - [x] A/B test plan (`reports/ab_test_plan.md`)
 - [x] Automated tests for every November script (`tests/`)
+- [x] Simulator deployed to Streamlit Community Cloud, with the link in the README
 
 ---
 
@@ -38,9 +39,6 @@ What is done, what changed from the original plan, and what is left.
 ---
 
 ## Left to do
-- [ ] Merge into `main` on GitHub
-- [ ] Deploy the simulator to Streamlit Community Cloud
-- [ ] Add the live link and a screenshot to the README
 - [ ] Add learning log entries for version 2, in my own words
 
 ## Ideas for later
