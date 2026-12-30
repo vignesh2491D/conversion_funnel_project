@@ -1,0 +1,444 @@
+leak_rank,category_code,price_band,cart_items,abandoned_items,lost_items,abandoned_value,lost_value,cart_to_purchase_pct,direct_purchase_pct,cart_tracking
+1,electronics.smartphone,4: $300-1000,72387,30959,24963,20636678.85,16694467.65,57.23,1.25,ok
+2,electronics.smartphone,5: $1000+,23525,10688,8837,14301109.73,11862476.17,54.57,1.86,ok
+3,electronics.smartphone,3: $100-300,137128,61537,47510,11713220.79,9069978.34,55.12,1.01,ok
+4,unknown,4: $300-1000,17406,9777,8111,4289189.53,3585827.05,43.83,1.57,ok
+5,unknown,3: $100-300,39876,22821,19598,3919985.41,3370767.16,42.77,1.46,ok
+6,unknown,2: $25-100,120683,76964,62126,3853429.76,3125876.01,36.23,1.47,ok
+7,electronics.video.tv,4: $300-1000,10685,5388,4558,2667868.88,2251688.18,49.57,1.23,ok
+8,computers.notebook,4: $300-1000,6100,3334,2718,1968794.63,1582347.11,45.34,1.46,ok
+9,computers.notebook,5: $1000+,1515,890,720,1321186.1,1082910.27,41.25,2.19,ok
+10,unknown,5: $1000+,1090,682,613,1089314.34,986946.44,37.43,1.69,ok
+11,appliances.kitchen.washer,4: $300-1000,5695,2939,2397,1125942.93,922554.06,48.39,1.61,ok
+12,electronics.clocks,4: $300-1000,5377,2230,1823,1006789.84,824035.02,58.53,2.02,ok
+13,electronics.audio.headphone,3: $100-300,14566,6549,4615,1065687.54,752266.07,55.04,2.21,ok
+14,appliances.kitchen.refrigerators,4: $300-1000,3056,1876,1538,908088.66,747358.96,38.61,1.75,ok
+15,electronics.video.tv,3: $100-300,7183,3854,3185,730234.46,601989.62,46.35,1.28,ok
+16,electronics.video.tv,5: $1000+,665,391,334,595279.22,514703.82,41.2,2.14,ok
+17,appliances.kitchen.refrigerators,3: $100-300,4750,2847,2271,635087.24,508577.5,40.06,2.16,ok
+18,computers.desktop,4: $300-1000,1203,761,670,462238.64,407294.72,36.74,0.9,ok
+19,computers.notebook,3: $100-300,3821,1639,1435,427377.41,374944.6,57.11,1.22,ok
+20,appliances.kitchen.washer,3: $100-300,4362,2239,1810,422402.33,341199.39,48.67,1.3,ok
+21,appliances.environment.vacuum,3: $100-300,4628,2525,2038,406568.76,323709.38,45.44,1.73,ok
+22,apparel.shoes,2: $25-100,7800,4910,4244,374057.14,322698.19,37.05,0.93,ok
+23,electronics.audio.headphone,4: $300-1000,2179,1220,924,413755.46,313416.8,44.01,4.1,ok
+24,electronics.smartphone,2: $25-100,8696,4353,3491,364948.1,291356.24,49.94,0.87,ok
+25,electronics.clocks,3: $100-300,3490,1822,1426,357322.49,277325.67,47.79,2.23,ok
+26,furniture.living_room.sofa,4: $300-1000,833,542,476,284535.21,251219.22,34.93,1.36,ok
+27,appliances.environment.vacuum,4: $300-1000,1184,728,576,312717.06,248606.72,38.51,2.56,ok
+28,unknown,1: under $25,34475,23977,20683,286512.68,243069.87,30.45,1.48,ok
+29,electronics.tablet,4: $300-1000,860,546,453,284167.95,234498.03,36.51,2.48,ok
+30,electronics.tablet,3: $100-300,2763,1416,1099,217976.31,169484.08,48.75,1.32,ok
+31,appliances.kitchen.refrigerators,5: $1000+,184,117,106,163736.31,148389.68,36.41,1.47,ok
+32,computers.desktop,5: $1000+,180,110,89,177015.0,148286.01,38.89,2.78,ok
+33,electronics.audio.headphone,2: $25-100,8964,5186,3841,197975.81,148165.39,42.15,1.56,ok
+34,electronics.clocks,5: $1000+,161,96,93,147732.9,144035.51,40.37,1.52,ok
+35,auto.accessories.alarm,3: $100-300,1896,1054,818,158240.01,123053.88,44.41,1.41,ok
+36,apparel.shoes,3: $100-300,1786,1149,990,140740.52,121311.62,35.67,0.93,ok
+37,appliances.environment.vacuum,2: $25-100,4486,2257,1850,146570.09,120374.9,49.69,1.46,ok
+38,computers.peripherals.printer,3: $100-300,1572,880,673,156876.19,118810.18,44.02,1.56,ok
+39,furniture.bedroom.bed,3: $100-300,1358,830,705,135654.0,115953.78,38.88,2.04,ok
+40,electronics.tablet,5: $1000+,142,99,87,128739.72,113601.12,30.28,2.27,ok
+41,appliances.kitchen.dishwasher,4: $300-1000,468,314,258,135578.5,112716.61,32.91,1.28,ok
+42,electronics.clocks,2: $25-100,4151,2238,1855,120194.96,99197.02,46.09,1.54,ok
+43,auto.accessories.player,3: $100-300,1220,655,541,113548.78,92717.42,46.31,0.53,ok
+44,appliances.sewing_machine,3: $100-300,1240,743,598,113150.77,90975.65,40.08,2.17,ok
+45,furniture.living_room.cabinet,4: $300-1000,341,223,194,96462.45,84035.16,34.6,0.84,ok
+46,furniture.living_room.cabinet,3: $100-300,861,507,426,93316.38,78585.23,41.11,2.75,ok
+47,appliances.kitchen.oven,4: $300-1000,298,208,184,88466.84,78519.5,30.2,2.17,ok
+48,auto.accessories.videoregister,3: $100-300,982,597,483,95342.97,77090.5,39.21,2.28,ok
+49,appliances.environment.water_heater,3: $100-300,1357,713,578,89769.97,72693.93,47.46,1.38,ok
+50,computers.components.videocards,3: $100-300,704,475,363,92808.85,70245.07,32.53,0.43,ok
+51,computers.peripherals.monitor,3: $100-300,824,538,403,94395.17,69470.72,34.71,1.38,ok
+52,appliances.kitchen.hob,3: $100-300,727,484,375,85819.27,66514.54,33.43,2.41,ok
+53,appliances.environment.air_heater,2: $25-100,2892,1714,1387,81466.76,65836.12,40.73,1.09,ok
+54,furniture.living_room.sofa,5: $1000+,64,49,44,71888.0,65190.3,23.44,6.25,ok
+55,computers.components.videocards,4: $300-1000,292,173,131,86155.77,63495.45,40.75,0.0,ok
+56,appliances.environment.air_conditioner,4: $300-1000,217,130,111,65488.62,53605.2,40.09,0.0,ok
+57,kids.carriage,4: $300-1000,244,147,112,66432.28,50248.09,39.75,5.83,ok
+58,electronics.telephone,2: $25-100,2076,1117,935,59774.69,49792.12,46.19,0.93,ok
+59,kids.carriage,3: $100-300,800,430,354,60124.84,49664.64,46.25,1.86,ok
+60,appliances.kitchen.oven,3: $100-300,498,286,242,57867.38,49216.84,42.57,0.93,ok
+61,apparel.shoes.keds,2: $25-100,1512,946,850,54479.85,49121.47,37.43,1.05,ok
+62,furniture.bedroom.bed,4: $300-1000,185,119,111,51874.44,48545.96,35.68,2.94,ok
+63,appliances.kitchen.microwave,2: $25-100,2034,976,779,59458.72,47273.07,52.02,1.21,ok
+64,construction.tools.drill,2: $25-100,1759,1081,907,55678.0,46733.45,38.54,1.31,ok
+65,appliances.kitchen.microwave,3: $100-300,928,440,363,57065.97,46563.07,52.59,2.01,ok
+66,construction.tools.drill,3: $100-300,606,382,309,57274.88,46439.84,36.96,1.75,ok
+67,appliances.kitchen.blender,2: $25-100,1918,1082,920,54168.49,46164.55,43.59,1.88,ok
+68,computers.peripherals.monitor,4: $300-1000,266,151,110,63094.14,45291.72,43.23,3.36,ok
+69,appliances.kitchen.washer,2: $25-100,1001,581,487,53431.72,44774.38,41.96,1.18,ok
+70,electronics.audio.subwoofer,3: $100-300,819,367,315,50989.46,44093.07,55.19,0.44,ok
+71,appliances.kitchen.oven,2: $25-100,1767,1051,843,54615.55,43842.82,40.52,0.97,ok
+72,computers.desktop,3: $100-300,469,278,239,50716.5,43183.68,40.72,1.04,ok
+73,construction.tools.generator,3: $100-300,535,322,257,54411.51,42989.6,39.81,1.39,ok
+74,appliances.environment.air_conditioner,3: $100-300,332,233,191,51194.76,42527.98,29.82,0.0,ok
+75,appliances.sewing_machine,5: $1000+,81,37,33,47607.27,42060.9,54.32,0.0,ok
+76,electronics.camera.video,4: $300-1000,174,108,84,51832.12,41248.25,37.93,2.94,ok
+77,construction.tools.welding,3: $100-300,425,301,261,45912.47,40001.0,29.18,0.8,ok
+78,appliances.kitchen.hob,4: $300-1000,178,129,102,52005.43,39754.21,27.53,3.92,ok
+79,construction.tools.saw,3: $100-300,432,270,224,48419.62,39690.46,37.5,1.22,ok
+80,construction.tools.generator,4: $300-1000,129,94,74,49422.03,39031.46,27.13,0.0,ok
+81,kids.skates,4: $300-1000,151,97,87,43086.96,38923.86,35.76,0.0,ok
+82,appliances.kitchen.meat_grinder,3: $100-300,631,323,252,48368.69,37979.74,48.81,0.65,ok
+83,electronics.audio.subwoofer,2: $25-100,1205,784,696,42213.12,37462.19,34.94,2.09,ok
+84,electronics.audio.acoustic,5: $1000+,36,26,23,41097.97,36978.17,27.78,0.0,ok
+85,electronics.audio.acoustic,3: $100-300,483,264,223,43180.58,36782.68,45.34,0.45,ok
+86,sport.bicycle,4: $300-1000,114,88,63,50868.51,36678.44,22.81,0.0,ok
+87,sport.trainer,3: $100-300,376,245,203,43732.11,36314.71,34.84,2.24,ok
+88,appliances.environment.water_heater,2: $25-100,999,627,504,44393.14,36167.32,37.24,1.06,ok
+89,computers.peripherals.printer,4: $300-1000,134,78,66,41527.85,35928.04,41.79,3.45,ok
+90,auto.accessories.player,2: $25-100,1170,627,535,40419.66,34588.97,46.41,1.45,ok
+91,appliances.kitchen.hood,3: $100-300,400,267,219,41420.77,34462.09,33.25,2.21,ok
+92,appliances.iron,2: $25-100,1798,894,736,41595.11,34394.88,50.28,1.53,ok
+93,appliances.kitchen.coffee_machine,5: $1000+,30,23,22,35365.53,34207.46,23.33,12.5,ok
+94,construction.tools.welding,4: $300-1000,118,83,73,37442.87,33255.96,29.66,0.0,ok
+95,appliances.kitchen.meat_grinder,2: $25-100,1184,690,588,38700.12,33209.67,41.72,2.18,ok
+96,appliances.kitchen.kettle,2: $25-100,1744,963,793,40561.93,32888.25,44.78,1.51,ok
+97,construction.tools.saw,4: $300-1000,148,81,66,39222.61,32279.13,45.27,0.0,ok
+98,electronics.video.projector,4: $300-1000,108,78,61,41207.33,32209.94,27.78,3.23,ok
+99,auto.accessories.player,4: $300-1000,182,100,85,37856.88,32072.1,45.05,1.2,ok
+100,furniture.kitchen.table,3: $100-300,436,251,210,37670.4,31547.87,42.43,3.65,ok
+101,computers.components.cpu,3: $100-300,357,234,170,42939.51,31357.05,34.45,2.38,ok
+102,sport.trainer,4: $300-1000,120,80,63,38680.12,30447.45,33.33,2.44,ok
+103,construction.tools.saw,2: $25-100,825,488,399,37515.27,30433.99,40.85,0.59,ok
+104,appliances.kitchen.coffee_machine,4: $300-1000,101,67,48,40430.16,29561.06,33.66,5.56,ok
+105,electronics.audio.acoustic,4: $300-1000,118,75,59,37968.2,29522.53,36.44,2.27,ok
+106,construction.tools.drill,4: $300-1000,123,88,65,37191.87,27984.92,28.46,0.0,ok
+107,appliances.sewing_machine,4: $300-1000,91,64,55,30445.41,26361.75,29.67,0.0,ok
+108,appliances.kitchen.washer,5: $1000+,33,22,20,28424.56,26056.46,33.33,0.0,ok
+109,appliances.kitchen.grill,4: $300-1000,123,84,66,31791.08,25087.98,31.71,4.88,ok
+110,electronics.tablet,2: $25-100,798,452,380,29855.74,24914.95,43.36,1.42,ok
+111,appliances.environment.air_heater,3: $100-300,347,209,169,30606.72,24550.85,39.77,1.43,ok
+112,auto.accessories.videoregister,2: $25-100,842,534,453,28348.99,24237.81,36.58,0.32,ok
+113,kids.carriage,2: $25-100,667,380,319,28816.9,24145.15,43.03,1.37,ok
+114,computers.desktop,2: $25-100,845,523,441,28618.69,23976.99,38.11,0.92,ok
+115,computers.components.cpu,4: $300-1000,83,61,51,28797.49,23929.06,26.51,0.0,ok
+116,computers.components.hdd,2: $25-100,1071,626,469,31846.66,23323.24,41.55,1.33,ok
+117,accessories.bag,2: $25-100,856,527,446,25902.4,22159.29,38.43,1.5,ok
+118,furniture.kitchen.chair,2: $25-100,804,490,416,25014.46,21025.23,39.05,1.57,ok
+119,apparel.shoes.keds,3: $100-300,265,167,160,21368.89,20523.92,36.98,3.92,ok
+120,electronics.audio.music_tools.piano,3: $100-300,263,146,115,25786.01,20077.76,44.49,0.85,ok
+121,sport.bicycle,3: $100-300,222,132,121,21751.34,19977.12,40.54,0.0,ok
+122,electronics.audio.headphone,1: under $25,3124,2144,1730,24432.74,19193.42,31.37,1.51,ok
+123,auto.accessories.alarm,2: $25-100,429,254,221,21876.48,19183.96,40.79,2.78,ok
+124,appliances.personal.massager,4: $300-1000,86,44,32,26340.55,19044.32,48.84,4.55,ok
+125,computers.ebooks,3: $100-300,258,160,131,23315.07,18955.54,37.98,1.01,ok
+126,furniture.kitchen.chair,3: $100-300,286,156,114,25912.97,18835.72,45.45,1.52,ok
+127,electronics.camera.photo,5: $1000+,18,12,11,20979.42,18663.02,33.33,0.0,ok
+128,appliances.kitchen.hood,2: $25-100,576,368,306,22057.28,18505.34,36.11,2.8,ok
+129,appliances.environment.air_heater,1: under $25,2057,1407,1128,22886.89,18058.56,31.6,0.61,ok
+130,electronics.audio.music_tools.piano,4: $300-1000,70,46,39,20993.21,18028.81,34.29,4.0,ok
+131,auto.accessories.alarm,4: $300-1000,68,45,35,22020.21,17831.69,33.82,0.0,ok
+132,sport.bicycle,5: $1000+,10,10,10,17788.03,17788.03,0.0,,ok
+133,appliances.kitchen.blender,3: $100-300,288,153,124,22041.48,17734.18,46.88,2.17,ok
+134,appliances.environment.air_conditioner,5: $1000+,22,13,13,17696.85,17696.85,40.91,0.0,ok
+135,electronics.telephone,1: under $25,2346,1490,1213,21417.16,17575.1,36.49,0.47,ok
+136,construction.tools.welding,2: $25-100,418,281,237,20130.41,17264.07,32.78,0.0,ok
+137,computers.components.videocards,5: $1000+,13,10,10,16627.64,16627.64,23.08,0.0,ok
+138,kids.toys,2: $25-100,753,448,377,19347.26,16394.24,40.5,1.29,ok
+139,appliances.iron,3: $100-300,241,123,106,18648.82,16321.38,48.96,2.48,ok
+140,kids.carriage,5: $1000+,13,13,12,17194.79,15830.53,0.0,,ok
+141,kids.dolls,2: $25-100,486,375,327,18105.67,15776.13,22.84,1.77,ok
+142,appliances.sewing_machine,2: $25-100,402,239,189,19876.07,15523.6,40.55,0.61,ok
+143,apparel.costume,2: $25-100,490,284,246,17473.52,15254.75,42.04,1.44,ok
+144,furniture.bedroom.bed,2: $25-100,367,237,198,17790.65,14823.74,35.42,4.41,ok
+145,appliances.kitchen.grill,3: $100-300,219,120,86,19674.77,14336.61,45.21,4.81,ok
+146,appliances.kitchen.juicer,3: $100-300,200,110,95,16791.35,14023.15,45.0,1.1,ok
+147,furniture.kitchen.table,5: $1000+,16,11,11,13673.38,13673.38,31.25,0.0,ok
+148,auto.accessories.radar,2: $25-100,388,223,187,16390.16,13595.81,42.53,0.6,ok
+149,appliances.iron,4: $300-1000,53,30,30,13483.26,13483.26,43.4,4.17,ok
+150,appliances.kitchen.mixer,3: $100-300,213,110,91,15478.66,12945.95,48.36,2.83,ok
+151,construction.tools.saw,5: $1000+,11,9,9,12883.88,12883.88,18.18,0.0,ok
+152,construction.tools.generator,5: $1000+,14,11,9,16537.86,12803.92,21.43,0.0,ok
+153,auto.accessories.compressor,4: $300-1000,58,34,31,13845.37,12743.98,41.38,4.0,ok
+154,appliances.kitchen.mixer,2: $25-100,612,351,273,15625.91,12367.13,42.65,1.88,ok
+155,computers.components.memory,2: $25-100,573,336,259,16284.45,12330.28,41.36,0.42,ok
+156,appliances.kitchen.kettle,1: under $25,1443,1036,886,13914.31,11955.44,28.21,0.49,ok
+157,appliances.kitchen.coffee_machine,3: $100-300,149,92,69,15902.75,11918.89,38.26,0.0,ok
+158,computers.components.motherboard,3: $100-300,143,86,73,13170.8,11101.71,39.86,0.0,ok
+159,apparel.costume,3: $100-300,152,80,75,11791.04,11088.33,47.37,0.0,ok
+160,electronics.audio.music_tools.piano,5: $1000+,12,8,6,14596.31,10942.47,33.33,0.0,ok
+161,furniture.kitchen.table,4: $300-1000,40,23,21,12149.48,10926.8,42.5,0.0,ok
+162,computers.components.hdd,3: $100-300,149,88,63,13879.66,10180.12,40.94,1.61,ok
+163,construction.tools.pump,3: $100-300,127,93,76,12069.58,9966.94,26.77,0.0,ok
+164,accessories.bag,3: $100-300,125,82,74,10754.81,9612.99,34.4,2.27,ok
+165,kids.toys,1: under $25,1024,762,689,10442.64,9526.22,25.59,2.24,ok
+166,computers.peripherals.mouse,2: $25-100,480,314,240,12386.25,9435.44,34.58,2.35,ok
+167,electronics.clocks,1: under $25,822,521,460,10584.14,9356.44,36.62,1.63,ok
+168,computers.components.motherboard,2: $25-100,236,167,129,11788.56,9192.86,29.24,2.82,ok
+169,sport.trainer,5: $1000+,9,8,7,9997.07,8967.47,11.11,0.0,ok
+170,furniture.kitchen.table,2: $25-100,241,168,136,10823.38,8932.93,30.29,0.0,ok
+171,appliances.personal.hair_cutter,2: $25-100,474,248,187,11685.94,8680.38,47.68,2.16,ok
+172,appliances.kitchen.mixer,4: $300-1000,22,13,13,8534.3,8534.3,40.91,0.0,ok
+173,computers.components.cooler,2: $25-100,367,213,162,11409.18,8492.27,41.96,0.65,ok
+174,construction.tools.generator,2: $25-100,284,155,128,9770.92,8195.21,45.42,2.27,ok
+175,auto.accessories.compressor,3: $100-300,133,68,59,9260.11,8167.9,48.87,0.0,ok
+176,electronics.camera.photo,4: $300-1000,47,22,17,10535.59,8080.68,53.19,0.0,ok
+177,appliances.personal.scales,1: under $25,1240,779,680,9332.82,8005.58,37.18,1.5,ok
+178,furniture.living_room.chair,3: $100-300,126,70,51,11197.38,7970.6,44.44,1.75,ok
+179,kids.swing,2: $25-100,267,167,119,11496.94,7941.7,37.45,2.91,ok
+180,apparel.costume,4: $300-1000,24,19,18,8200.45,7814.6,20.83,0.0,ok
+181,appliances.kitchen.oven,5: $1000+,5,5,5,7768.34,7768.34,0.0,,ok
+182,electronics.camera.video,3: $100-300,84,51,42,8992.13,7747.79,39.29,0.0,ok
+183,computers.peripherals.monitor,2: $25-100,188,113,95,9251.79,7681.37,39.89,5.06,ok
+184,appliances.environment.vacuum,5: $1000+,7,7,7,7664.99,7664.99,0.0,,ok
+185,appliances.kitchen.dishwasher,3: $100-300,54,36,28,9641.58,7506.67,33.33,10.0,ok
+186,furniture.living_room.sofa,3: $100-300,70,32,30,7950.13,7384.03,54.29,2.56,ok
+187,auto.accessories.compressor,2: $25-100,313,197,160,9262.23,7374.14,37.06,0.0,ok
+188,electronics.audio.microphone,3: $100-300,85,56,44,8935.49,7012.8,34.12,3.33,ok
+189,sport.snowboard,4: $300-1000,21,16,15,7393.76,6982.17,23.81,16.67,ok
+190,computers.peripherals.mouse,1: under $25,1332,915,740,8709.6,6858.56,31.31,1.65,ok
+191,accessories.wallet,2: $25-100,262,160,140,7730.95,6848.79,38.93,4.67,ok
+192,auto.accessories.videoregister,4: $300-1000,29,24,20,8005.73,6775.93,17.24,16.67,ok
+193,kids.skates,3: $100-300,51,41,34,7787.65,6629.56,19.61,0.0,ok
+194,computers.peripherals.keyboard,2: $25-100,233,145,116,8089.11,6438.36,37.77,2.22,ok
+195,construction.tools.pump,2: $25-100,181,129,112,7204.22,6258.59,28.73,0.0,ok
+196,appliances.iron,5: $1000+,6,4,3,7809.61,6234.31,33.33,0.0,ok
+197,appliances.kitchen.juicer,2: $25-100,245,149,124,7546.57,6233.0,39.18,2.04,ok
+198,apparel.shoes,4: $300-1000,25,16,16,6223.34,6223.34,36.0,0.0,ok
+199,kids.fmcg.diapers,1: under $25,1015,625,518,7456.65,6196.29,38.42,2.99,ok
+200,electronics.video.projector,5: $1000+,5,4,4,6116.92,6116.92,20.0,0.0,ok
+201,electronics.audio.acoustic,2: $25-100,178,103,95,6571.72,6103.33,42.13,2.6,ok
+202,kids.swing,3: $100-300,80,41,33,7587.3,6020.49,48.75,2.5,ok
+203,appliances.kitchen.coffee_machine,2: $25-100,191,128,102,7477.33,5986.61,32.98,3.08,ok
+204,computers.peripherals.printer,2: $25-100,145,96,83,6793.36,5954.66,33.79,0.0,ok
+205,computers.peripherals.monitor,5: $1000+,5,4,4,5901.9,5901.9,20.0,0.0,ok
+206,accessories.bag,1: under $25,803,534,443,7157.53,5887.88,33.5,1.47,ok
+207,appliances.kitchen.grill,2: $25-100,205,110,89,7068.02,5756.47,46.34,4.04,ok
+208,medicine.tools.tonometer,2: $25-100,281,160,126,7215.41,5733.35,43.06,0.82,ok
+209,auto.accessories.radar,3: $100-300,85,55,46,6778.18,5660.88,35.29,0.0,ok
+210,electronics.audio.microphone,4: $300-1000,16,13,11,7048.04,5620.98,18.75,0.0,ok
+211,electronics.audio.subwoofer,4: $300-1000,22,16,15,5954.34,5516.49,27.27,14.29,ok
+212,furniture.bathroom.bath,3: $100-300,50,35,32,5977.44,5493.97,30.0,6.25,ok
+213,sport.ski,4: $300-1000,20,13,13,5461.39,5461.39,35.0,0.0,ok
+214,appliances.kitchen.kettle,3: $100-300,71,44,39,6009.73,5446.42,38.03,6.9,ok
+215,appliances.iron,1: under $25,713,396,330,6437.84,5416.34,44.46,0.31,ok
+216,appliances.ironing_board,2: $25-100,316,157,130,6830.88,5401.29,50.32,1.24,ok
+217,computers.components.power_supply,2: $25-100,258,156,114,7006.33,5146.55,39.53,0.0,ok
+218,electronics.audio.music_tools.piano,2: $25-100,149,87,78,5775.11,5138.05,41.61,3.13,ok
+219,computers.components.motherboard,4: $300-1000,37,19,12,7910.73,5082.62,48.65,5.26,ok
+220,furniture.living_room.cabinet,5: $1000+,4,3,3,5009.37,5009.37,25.0,0.0,ok
+221,country_yard.cultivator,4: $300-1000,16,14,14,4981.62,4981.62,12.5,0.0,ok
+222,appliances.kitchen.toster,2: $25-100,230,126,112,5304.95,4803.7,45.22,0.95,ok
+223,construction.components.faucet,2: $25-100,196,119,108,5200.09,4716.93,39.29,0.0,ok
+224,construction.tools.welding,5: $1000+,5,4,4,4710.58,4710.58,20.0,0.0,ok
+225,furniture.living_room.chair,2: $25-100,185,104,76,6538.03,4635.09,43.78,1.22,ok
+226,appliances.kitchen.blender,1: under $25,432,282,241,5464.28,4611.64,34.72,0.66,ok
+227,appliances.environment.air_heater,4: $300-1000,27,12,10,5215.07,4592.52,55.56,0.0,ok
+228,computers.components.cpu,2: $25-100,97,76,59,5878.59,4557.78,21.65,0.0,ok
+229,accessories.bag,4: $300-1000,11,11,10,4902.85,4501.04,0.0,,ok
+230,furniture.bathroom.toilet,2: $25-100,121,82,68,5433.92,4454.92,32.23,2.5,ok
+231,appliances.personal.scales,2: $25-100,235,132,106,5201.94,4218.41,43.83,1.9,ok
+232,electronics.camera.photo,3: $100-300,34,23,20,4941.88,4215.44,32.35,8.33,ok
+233,appliances.kitchen.hood,4: $300-1000,18,12,11,4674.66,4192.25,33.33,0.0,ok
+234,apparel.dress,2: $25-100,100,73,70,4151.63,3999.77,27.0,0.0,ok
+235,sport.bicycle,2: $25-100,86,63,51,4488.32,3768.31,26.74,0.0,ok
+236,appliances.environment.water_heater,4: $300-1000,12,9,8,4163.6,3739.42,25.0,0.0,ok
+237,sport.ski,3: $100-300,33,21,19,4205.79,3717.23,36.36,0.0,ok
+238,computers.peripherals.printer,5: $1000+,7,3,3,3556.35,3556.35,57.14,0.0,ok
+239,appliances.kitchen.hob,2: $25-100,85,51,40,4473.92,3453.34,40.0,0.0,ok
+240,appliances.kitchen.hood,5: $1000+,3,2,2,3407.25,3407.25,33.33,0.0,ok
+241,computers.peripherals.keyboard,1: under $25,547,367,289,4304.52,3401.81,32.91,2.17,ok
+242,furniture.bathroom.bath,4: $300-1000,12,8,8,3367.55,3367.55,33.33,0.0,ok
+243,kids.swing,4: $300-1000,15,10,9,3743.25,3248.78,33.33,16.67,ok
+244,appliances.kitchen.mixer,1: under $25,433,251,222,3681.58,3236.82,42.03,0.0,ok
+245,electronics.video.tv,2: $25-100,59,35,33,3422.65,3227.07,40.68,0.0,ok
+246,computers.components.hdd,4: $300-1000,8,6,6,3171.18,3171.18,25.0,0.0,ok
+247,computers.peripherals.mouse,3: $100-300,53,33,25,4186.76,3166.14,37.74,0.0,ok
+248,appliances.personal.hair_cutter,1: under $25,378,234,197,3711.31,3158.23,38.1,2.04,ok
+249,auto.accessories.player,1: under $25,221,143,131,3445.91,3152.59,35.29,0.0,ok
+250,kids.skates,5: $1000+,5,2,2,3124.14,3124.14,60.0,0.0,ok
+251,appliances.kitchen.meat_grinder,4: $300-1000,11,11,9,3787.74,3099.06,0.0,,ok
+252,furniture.kitchen.chair,4: $300-1000,13,9,9,3065.25,3065.25,30.77,0.0,ok
+253,appliances.personal.massager,2: $25-100,163,95,73,3803.15,3054.15,41.72,0.0,ok
+254,construction.tools.drill,5: $1000+,2,2,2,3043.77,3043.77,0.0,,ok
+255,furniture.living_room.cabinet,2: $25-100,66,45,43,3130.39,3016.53,31.82,4.55,ok
+256,electronics.audio.microphone,5: $1000+,2,2,2,2858.5,2858.5,0.0,,ok
+257,electronics.audio.microphone,2: $25-100,143,86,67,3674.6,2833.14,39.86,1.72,ok
+258,sport.snowboard,3: $100-300,36,16,13,3430.99,2823.76,55.56,4.76,ok
+259,apparel.shirt,2: $25-100,86,61,60,2626.07,2595.44,29.07,3.85,ok
+260,apparel.jeans,2: $25-100,128,74,72,2631.75,2552.21,42.19,0.0,ok
+261,appliances.kitchen.refrigerators,2: $25-100,54,35,29,3043.61,2526.36,35.19,0.0,ok
+262,furniture.bathroom.toilet,3: $100-300,34,22,17,3150.0,2490.35,35.29,0.0,ok
+263,electronics.camera.video,5: $1000+,6,2,1,3524.5,2469.39,66.67,0.0,ok
+264,computers.peripherals.keyboard,3: $100-300,53,28,19,3778.58,2450.01,47.17,0.0,ok
+265,appliances.kitchen.microwave,4: $300-1000,20,10,6,3758.83,2444.69,50.0,0.0,ok
+266,appliances.kitchen.microwave,5: $1000+,2,2,2,2438.36,2438.36,0.0,,ok
+267,furniture.bedroom.blanket,2: $25-100,98,54,50,2582.01,2432.35,44.9,2.22,ok
+268,computers.components.memory,1: under $25,230,175,132,3170.08,2324.98,23.91,1.79,ok
+269,construction.tools.painting,2: $25-100,73,53,48,2546.68,2310.47,27.4,0.0,ok
+270,computers.components.videocards,2: $25-100,48,38,32,2686.24,2287.49,20.83,9.09,ok
+271,computers.components.memory,3: $100-300,44,22,18,2694.62,2276.01,50.0,0.0,ok
+272,electronics.audio.subwoofer,1: under $25,199,147,132,2507.82,2251.3,26.13,0.0,ok
+273,computers.components.cooler,3: $100-300,35,22,19,2583.2,2222.82,37.14,0.0,ok
+274,auto.accessories.winch,4: $300-1000,4,4,4,2133.56,2133.56,0.0,,ok
+275,appliances.kitchen.steam_cooker,2: $25-100,93,40,31,2754.36,2036.57,56.99,0.0,ok
+276,construction.components.faucet,3: $100-300,25,16,14,2389.29,2018.18,36.0,10.0,ok
+277,appliances.personal.hair_cutter,3: $100-300,41,18,14,2807.21,2010.71,56.1,0.0,ok
+278,appliances.kitchen.steam_cooker,5: $1000+,2,1,1,2001.9,2001.9,50.0,0.0,ok
+279,construction.tools.drill,1: under $25,140,106,95,2218.77,1985.99,24.29,0.0,ok
+280,furniture.living_room.chair,4: $300-1000,17,5,5,1925.33,1925.33,70.59,0.0,ok
+281,kids.skates,2: $25-100,78,51,42,2336.36,1921.39,34.62,0.0,ok
+282,apparel.trousers,2: $25-100,60,44,43,1951.35,1908.88,26.67,5.88,ok
+283,kids.dolls,1: under $25,200,145,134,2037.14,1904.5,27.5,0.0,ok
+284,furniture.kitchen.chair,1: under $25,226,156,137,2176.66,1890.12,30.97,0.0,ok
+285,electronics.audio.subwoofer,5: $1000+,2,1,1,1876.5,1876.5,50.0,0.0,ok
+286,construction.tools.painting,4: $300-1000,7,3,3,1822.44,1822.44,57.14,0.0,ok
+287,computers.components.power_supply,3: $100-300,34,18,13,2483.03,1794.92,47.06,5.88,ok
+288,computers.desktop,1: under $25,255,175,151,2044.0,1787.88,31.37,1.23,ok
+289,electronics.audio.microphone,1: under $25,225,161,141,1951.73,1730.17,28.44,3.03,ok
+290,construction.components.faucet,5: $1000+,1,1,1,1671.6,1671.6,0.0,,ok
+291,appliances.ironing_board,1: under $25,183,112,100,1857.31,1639.6,38.8,0.0,ok
+292,computers.ebooks,2: $25-100,32,25,19,2153.45,1620.07,21.88,0.0,ok
+293,computers.components.cooler,1: under $25,279,205,159,2027.83,1540.29,26.52,2.63,ok
+294,construction.tools.pump,5: $1000+,1,1,1,1430.14,1430.14,0.0,,ok
+295,appliances.kitchen.coffee_machine,1: under $25,123,86,73,1675.95,1428.79,30.08,0.0,ok
+296,computers.components.hdd,1: under $25,175,119,72,2357.15,1427.81,32.0,5.08,ok
+297,appliances.kitchen.coffee_grinder,2: $25-100,71,39,33,1720.73,1418.9,45.07,0.0,ok
+298,auto.accessories.parktronic,2: $25-100,54,36,32,1625.08,1416.58,33.33,5.26,ok
+299,appliances.kitchen.steam_cooker,3: $100-300,31,18,13,1897.93,1396.13,41.94,0.0,ok
+300,apparel.underwear,1: under $25,107,90,88,1412.58,1377.98,15.89,5.56,ok
+301,computers.components.cpu,5: $1000+,1,1,1,1364.45,1364.45,0.0,,ok
+302,electronics.camera.video,2: $25-100,43,29,21,1802.51,1344.09,32.56,0.0,ok
+303,appliances.environment.air_heater,5: $1000+,1,1,1,1342.86,1342.86,0.0,,ok
+304,appliances.kitchen.mixer,5: $1000+,1,1,1,1342.06,1342.06,0.0,,ok
+305,appliances.ironing_board,3: $100-300,16,12,10,1518.12,1317.4,25.0,0.0,ok
+306,computers.components.memory,4: $300-1000,11,4,2,1918.07,1296.42,63.64,0.0,ok
+307,furniture.universal.light,4: $300-1000,5,4,3,1654.39,1287.03,20.0,0.0,ok
+308,stationery.cartrige,1: under $25,200,144,119,1532.19,1230.44,28.0,1.75,ok
+309,appliances.kitchen.toster,1: under $25,133,85,66,1547.65,1213.5,36.09,0.0,ok
+310,furniture.bedroom.pillow,2: $25-100,38,26,23,1349.64,1155.85,31.58,7.69,ok
+311,construction.components.faucet,1: under $25,93,65,57,1278.64,1125.41,30.11,0.0,ok
+312,construction.tools.pump,4: $300-1000,7,3,3,1115.31,1115.31,57.14,0.0,ok
+313,furniture.bathroom.bath,2: $25-100,24,14,14,1095.35,1095.35,41.67,9.09,ok
+314,appliances.kitchen.hob,5: $1000+,3,1,1,1058.19,1058.19,66.67,0.0,ok
+315,kids.toys,3: $100-300,16,9,9,1053.36,1053.36,43.75,0.0,ok
+316,apparel.glove,2: $25-100,31,23,20,1272.38,1040.72,25.81,0.0,ok
+317,furniture.bedroom.pillow,1: under $25,125,89,84,1079.12,1028.12,28.8,0.0,ok
+318,computers.peripherals.camera,3: $100-300,13,11,7,1629.12,1010.82,15.38,0.0,ok
+319,apparel.underwear,2: $25-100,40,32,32,986.78,986.78,20.0,0.0,ok
+320,apparel.jumper,1: under $25,74,51,48,1031.74,960.7,31.08,0.0,ok
+321,appliances.personal.massager,1: under $25,138,80,66,1158.6,954.27,42.03,1.69,ok
+322,construction.tools.light,1: under $25,111,90,77,1034.81,929.54,18.92,0.0,ok
+323,country_yard.lawn_mower,3: $100-300,7,5,5,908.59,908.59,28.57,0.0,ok
+324,sport.trainer,2: $25-100,43,22,13,1532.39,901.44,48.84,0.0,ok
+325,country_yard.cultivator,3: $100-300,6,5,4,1124.09,868.74,16.67,0.0,ok
+326,appliances.personal.massager,3: $100-300,11,7,6,954.95,849.41,36.36,0.0,ok
+327,stationery.cartrige,2: $25-100,34,27,18,1343.33,837.87,20.59,0.0,ok
+328,appliances.kitchen.coffee_grinder,1: under $25,79,50,44,936.49,827.59,36.71,6.45,ok
+329,construction.components.faucet,4: $300-1000,6,2,2,824.99,824.99,66.67,0.0,ok
+330,auto.accessories.radar,4: $300-1000,2,2,2,823.34,823.34,0.0,,ok
+331,construction.tools.light,3: $100-300,8,6,6,806.92,806.92,25.0,0.0,ok
+332,apparel.shoes.moccasins,2: $25-100,19,13,13,776.1,776.1,31.58,0.0,ok
+333,kids.dolls,3: $100-300,9,7,6,914.03,775.03,22.22,0.0,ok
+334,appliances.kitchen.blender,4: $300-1000,2,2,2,767.03,767.03,0.0,,ok
+335,furniture.universal.light,2: $25-100,22,14,13,762.96,727.82,36.36,0.0,ok
+336,furniture.universal.light,3: $100-300,3,3,3,725.32,725.32,0.0,,ok
+337,country_yard.lawn_mower,2: $25-100,13,10,8,881.22,716.49,23.08,0.0,ok
+338,sport.tennis,3: $100-300,4,4,4,713.54,713.54,0.0,,ok
+339,appliances.kitchen.toster,3: $100-300,22,3,3,654.66,654.66,86.36,0.0,ok
+340,construction.tools.light,2: $25-100,15,12,11,686.66,649.24,20.0,0.0,ok
+341,auto.accessories.parktronic,3: $100-300,6,5,5,617.8,617.8,16.67,0.0,ok
+342,apparel.shoes.sandals,2: $25-100,38,19,17,677.23,605.67,50.0,0.0,ok
+343,appliances.kitchen.toster,4: $300-1000,1,1,1,587.24,587.24,0.0,,ok
+344,apparel.tshirt,1: under $25,52,42,42,577.48,577.48,19.23,0.0,ok
+345,sport.tennis,2: $25-100,21,14,13,645.05,568.09,33.33,0.0,ok
+346,computers.notebook,1: under $25,86,53,42,719.51,556.48,38.37,0.0,ok
+347,apparel.shirt,3: $100-300,11,5,5,554.99,554.99,54.55,0.0,ok
+348,sport.snowboard,2: $25-100,10,8,8,553.41,553.41,20.0,0.0,ok
+349,computers.notebook,2: $25-100,40,19,18,580.62,553.08,52.5,0.0,ok
+350,furniture.bedroom.blanket,1: under $25,69,43,42,558.25,543.94,37.68,0.0,ok
+351,auto.accessories.compressor,1: under $25,36,24,24,531.45,531.45,33.33,0.0,ok
+352,apparel.belt,2: $25-100,26,17,16,575.56,523.05,34.62,0.0,ok
+353,apparel.shirt,1: under $25,48,34,31,565.83,499.16,29.17,6.67,ok
+354,furniture.bedroom.pillow,3: $100-300,5,4,4,477.92,477.92,20.0,0.0,ok
+355,auto.accessories.anti_freeze,2: $25-100,28,19,17,510.96,459.48,32.14,0.0,ok
+356,country_yard.lawn_mower,4: $300-1000,2,1,1,414.1,414.1,50.0,0.0,ok
+357,electronics.telephone,3: $100-300,8,5,4,512.36,409.94,37.5,0.0,ok
+358,computers.ebooks,4: $300-1000,1,1,1,408.27,408.27,0.0,,ok
+359,accessories.wallet,4: $300-1000,1,1,1,401.3,401.3,0.0,,ok
+360,apparel.tshirt,2: $25-100,20,11,11,399.72,399.72,45.0,0.0,ok
+361,construction.tools.painting,3: $100-300,5,3,3,396.11,396.11,40.0,0.0,ok
+362,computers.peripherals.camera,4: $300-1000,1,1,1,371.42,371.42,0.0,,ok
+363,apparel.skirt,2: $25-100,13,9,9,357.29,357.29,30.77,0.0,ok
+364,apparel.shoes.keds,4: $300-1000,2,1,1,355.22,355.22,50.0,0.0,ok
+365,computers.peripherals.camera,1: under $25,40,29,23,461.84,352.15,27.5,0.0,ok
+366,apparel.dress,3: $100-300,4,3,3,350.07,350.07,25.0,0.0,ok
+367,apparel.dress,4: $300-1000,1,1,1,350.07,350.07,0.0,,ok
+368,appliances.ironing_board,4: $300-1000,1,1,1,347.47,347.47,0.0,,ok
+369,computers.peripherals.keyboard,4: $300-1000,1,1,1,321.73,321.73,0.0,,ok
+370,appliances.kitchen.kettle,4: $300-1000,1,1,1,309.4,309.4,0.0,,ok
+371,construction.tools.pump,1: under $25,35,27,23,378.74,303.2,22.86,0.0,ok
+372,apparel.sock,2: $25-100,17,12,7,534.04,302.8,29.41,16.67,ok
+373,apparel.shoes.moccasins,3: $100-300,4,3,3,301.17,301.17,25.0,0.0,ok
+374,computers.components.power_supply,1: under $25,29,21,15,420.46,298.17,27.59,0.0,ok
+375,furniture.living_room.chair,1: under $25,35,27,24,349.75,297.5,22.86,11.11,ok
+376,apparel.jumper,2: $25-100,23,11,10,316.32,290.84,52.17,0.0,ok
+377,medicine.tools.tonometer,3: $100-300,3,1,1,288.81,288.81,66.67,0.0,ok
+378,kids.skates,1: under $25,23,15,14,284.33,263.76,34.78,11.11,ok
+379,construction.tools.soldering,1: under $25,22,18,18,249.75,249.75,18.18,0.0,ok
+380,construction.tools.welding,1: under $25,26,17,12,305.1,231.52,34.62,0.0,ok
+381,auto.accessories.anti_freeze,1: under $25,18,17,16,222.67,216.75,5.56,50.0,check
+382,accessories.wallet,1: under $25,29,19,17,249.62,216.16,34.48,0.0,ok
+383,apparel.shoes.slipons,2: $25-100,4,4,4,215.7,215.7,0.0,,ok
+384,apparel.shoes,1: under $25,38,28,23,215.19,215.19,26.32,0.0,ok
+385,computers.peripherals.camera,2: $25-100,7,5,4,240.0,212.31,28.57,0.0,ok
+386,apparel.trousers,3: $100-300,2,1,1,211.07,211.07,50.0,0.0,ok
+387,apparel.shoes.sandals,1: under $25,21,14,10,294.71,209.77,33.33,0.0,ok
+388,sport.ski,2: $25-100,8,5,5,201.88,201.88,37.5,0.0,ok
+389,auto.accessories.videoregister,1: under $25,22,15,13,237.14,201.36,31.82,12.5,ok
+390,appliances.personal.scales,3: $100-300,5,3,1,558.33,186.11,40.0,0.0,ok
+391,apparel.shoes.ballet_shoes,2: $25-100,12,7,5,238.36,181.47,41.67,0.0,ok
+392,apparel.scarf,2: $25-100,8,7,7,178.36,178.36,12.5,0.0,ok
+393,furniture.bedroom.blanket,3: $100-300,1,1,1,167.31,167.31,0.0,,ok
+394,apparel.skirt,1: under $25,11,10,8,200.76,164.72,9.09,0.0,ok
+395,accessories.umbrella,1: under $25,15,10,9,177.6,159.84,33.33,0.0,ok
+396,appliances.environment.fan,1: under $25,28,18,13,230.95,154.54,35.71,0.0,ok
+397,accessories.wallet,3: $100-300,1,1,1,151.36,151.36,0.0,100.0,check
+398,construction.tools.painting,1: under $25,9,8,7,164.52,144.44,11.11,0.0,ok
+399,electronics.audio.music_tools.piano,1: under $25,30,17,10,244.63,143.9,43.33,0.0,ok
+400,apparel.belt,1: under $25,12,8,6,185.36,139.02,33.33,0.0,ok
+401,apparel.shoes.step_ins,2: $25-100,5,4,4,132.56,132.56,20.0,0.0,ok
+402,accessories.umbrella,2: $25-100,6,5,5,128.09,128.09,16.67,0.0,ok
+403,furniture.universal.light,1: under $25,20,13,7,160.8,111.11,35.0,0.0,ok
+404,appliances.kitchen.grill,1: under $25,12,7,6,131.0,108.89,41.67,0.0,ok
+405,appliances.kitchen.hob,1: under $25,8,6,5,110.93,99.64,25.0,0.0,ok
+406,appliances.kitchen.fryer,2: $25-100,3,2,2,92.62,92.62,33.33,0.0,ok
+407,apparel.shoes.ballet_shoes,1: under $25,11,5,4,113.77,91.12,54.55,0.0,ok
+408,kids.fmcg.diapers,2: $25-100,8,4,3,108.12,81.09,50.0,20.0,ok
+409,sport.bicycle,1: under $25,10,8,7,84.31,69.41,20.0,0.0,ok
+410,appliances.environment.fan,2: $25-100,4,2,1,110.64,55.32,50.0,0.0,ok
+411,apparel.trousers,1: under $25,4,4,4,55.08,55.08,0.0,,ok
+412,appliances.environment.vacuum,1: under $25,22,14,14,46.42,46.42,36.36,0.0,ok
+413,apparel.shoes.espadrilles,1: under $25,2,2,2,45.3,45.3,0.0,,ok
+414,apparel.sock,1: under $25,4,2,2,43.7,43.7,50.0,0.0,ok
+415,apparel.scarf,1: under $25,2,2,2,35.52,35.52,0.0,,ok
+416,apparel.shorts,1: under $25,6,5,5,35.27,35.27,16.67,0.0,ok
+417,sport.tennis,1: under $25,4,3,3,26.56,26.56,25.0,0.0,ok
+418,country_yard.furniture.hammok,2: $25-100,4,1,1,25.1,25.1,75.0,0.0,ok
+419,furniture.kitchen.table,1: under $25,2,1,1,22.39,22.39,50.0,0.0,ok
+420,apparel.dress,1: under $25,1,1,1,21.11,21.11,0.0,,ok
+421,auto.accessories.parktronic,1: under $25,1,1,1,20.59,20.59,0.0,,ok
+422,apparel.shoes.keds,1: under $25,3,2,2,18.53,18.53,33.33,0.0,ok
+423,apparel.shoes.slipons,1: under $25,2,1,1,16.99,16.99,50.0,0.0,ok
+424,appliances.kitchen.juicer,1: under $25,9,4,1,60.65,15.42,55.56,0.0,ok
+425,apparel.sock,3: $100-300,1,0,0,0.0,0.0,100.0,0.0,ok
+426,appliances.kitchen.juicer,4: $300-1000,3,0,0,0.0,0.0,100.0,0.0,ok
+427,appliances.kitchen.meat_grinder,1: under $25,1,1,1,0.0,0.0,0.0,,ok
+428,appliances.kitchen.microwave,1: under $25,2,0,0,0.0,0.0,100.0,0.0,ok
+429,appliances.kitchen.refrigerators,1: under $25,1,1,1,0.0,0.0,0.0,,ok
+430,appliances.kitchen.steam_cooker,1: under $25,1,0,0,0.0,0.0,100.0,0.0,ok
+431,computers.peripherals.monitor,1: under $25,4,3,1,0.0,0.0,25.0,0.0,ok
+432,construction.tools.generator,1: under $25,5,2,2,0.0,0.0,60.0,0.0,ok
+433,construction.tools.screw,2: $25-100,1,0,0,0.0,0.0,100.0,0.0,ok
+434,electronics.smartphone,1: under $25,29,20,14,0.0,0.0,31.03,0.0,ok
+435,electronics.tablet,1: under $25,2,2,2,0.0,0.0,0.0,,ok
+436,electronics.video.projector,3: $100-300,2,0,0,0.0,0.0,100.0,0.0,ok
+437,electronics.video.tv,1: under $25,5,2,2,0.0,0.0,60.0,0.0,ok
+438,furniture.bedroom.bed,1: under $25,2,0,0,0.0,0.0,100.0,0.0,ok
+439,furniture.living_room.cabinet,1: under $25,1,1,1,0.0,0.0,0.0,,ok
+440,furniture.living_room.sofa,1: under $25,3,3,3,0.0,0.0,0.0,,ok
+441,kids.carriage,1: under $25,1,1,1,0.0,0.0,0.0,,ok
+442,sport.ski,1: under $25,1,1,1,0.0,0.0,0.0,,ok
+443,sport.trainer,1: under $25,2,1,1,0.0,0.0,50.0,0.0,ok
